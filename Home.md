@@ -28,18 +28,17 @@ Planning for Galaxy components that the VGP really need will be started. If we h
 
 1. Nadolina has suggested:
 
-    _Regardless, the main things curators need are: _
+    Regardless, the main things curators need are:
 
-1. _a brief pipeline that prepares the decontaminated draft assemblies for dual curation _
-    1. _some text manipulation so we don't have duplicate names \
-_
-    2. _concatenating the haplotypes into a single fasta \
-_
-2. _a coverage track in bedgraph/bigwig format, derived from an alignment of HiFi reads to the diploid assembly_
-3. _gap track, which can be derived from the HiFi alignment, or from gfastats [fasta] -b gaps, or a couple of other tools I am sure _
-4. _telomere track, also in bedgraph or bigwig _
-5. _close comparator alignment (i.e./ with mashmap) _
-6. All dependencies will eventually go into Conda and tools to IUC. Development will necessarily be in a working environment and may temporarily involve non-conda dependencies for demonstration purposes. 
+     1. a brief pipeline that prepares the decontaminated draft assemblies for dual curation
+         *some text manipulation so we don't have duplicate names
+         *concatenating the haplotypes into a single fasta 
+     2. a coverage track in bedgraph/bigwig format, derived from an alignment of HiFi reads to the diploid assembly
+     3. gap track, which can be derived from the HiFi alignment, or from gfastats [fasta] -b gaps, or a couple of other tools I am sure
+     4. telomere track, also in bedgraph or bigwig
+     5. close comparator alignment (i.e./ with mashmap)
+
+2. All dependencies will eventually go into Conda and tools to IUC. Development will necessarily be in a working environment and may temporarily involve non-conda dependencies for demonstration purposes. 
 
 
 ##### Proposed action:
